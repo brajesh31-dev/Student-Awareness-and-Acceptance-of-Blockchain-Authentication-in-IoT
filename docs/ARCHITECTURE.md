@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository is a statistical research extension, not a blockchain implementation. Its inputs are a locally held survey CSV and disclosure-reviewed aggregate tables. It has no server, account system, authentication protocol, database service or collection endpoint.
+This repository is a statistical research extension, not a blockchain implementation. Its inputs are a locally held authorized survey CSV for private analysis, or independent fictional fixtures for the public site. It has no server, account system, authentication protocol, database service or collection endpoint.
 
 ## Data flow
 
@@ -14,7 +14,7 @@ Authorized local Student.zip
   -> private aggregate JSON output
   -> researcher review before publication
 
-Reviewed public aggregate CSVs
+Seeded fictional items generated in memory
   -> explicit static build allowlist
   -> dist/aggregate.json and HTML/CSS/JS
   -> GitHub Pages (after configuration and verification)
