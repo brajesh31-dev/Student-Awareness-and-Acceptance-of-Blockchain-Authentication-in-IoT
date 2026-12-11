@@ -13,10 +13,10 @@ node --check site/app.js
 python scripts/build_site.py
 ```
 
-CI also validates aggregate schema and the exact deployment artifact contents. The last verified pre-documentation revision d35d9ab passed these checks in run 48848002479.
+CI also validates aggregate schema and the exact deployment artifact contents. See the Actions results for the exact candidate commit.
 
 ## Additional manual gates
 
-In an authorized private environment, run both CLI analyses on the authorized local CSV and compare aggregate outputs with the committed tables using documented precision. Record environment, seed, valid draw count and differences. Keep respondent-level data out of logs.
+Use authorized private data only for separate, local empirical work. Never compare private figures in public CI logs or use real outputs to populate the fictional demonstration.
 
 For the dashboard, check HTTP loading, three metric buttons, five construct rows, ten HTMT rows, four VIF rows, three mediation rows, mobile overflow, keyboard navigation and runtime errors. Live browser verification is pending until deployment is configured. CodeQL and dependency alerts must be reviewed separately; passing CI is not proof of zero defects.
