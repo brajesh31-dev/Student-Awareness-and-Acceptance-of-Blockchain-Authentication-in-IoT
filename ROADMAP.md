@@ -2,11 +2,11 @@
 
 ## Implemented foundation
 
-Source inventory, private source organization, survey validation, descriptive analysis, exploratory validity diagnostics, composite regression and mediation, static aggregate dashboard and synthetic CI.
+Source audit, survey validation, descriptive analysis, exploratory validity diagnostics, composite regression and mediation, static aggregate dashboard and synthetic CI.
 
 ## Release preparation
 
-- Verify the current checkout against the exact authorized source in a private environment.
+- Verify the current analysis against authorized local data.
 - Audit public aggregate results and documentation links.
 - Enable GitHub Pages, verify the deployed dashboard at desktop and mobile sizes.
 - Review dependency updates, security alerts and release permissions.
