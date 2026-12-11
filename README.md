@@ -53,7 +53,7 @@ The study is cross-sectional. Associations and indirect effects do not by themse
 
 ## Reproducibility
 
-Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. A validated local CSV analysis pipeline and five synthetic regression tests are now available. Run the commands in [reproducibility guide](docs/REPRODUCIBILITY.md). Advanced item diagnostics, HTMT, VIF, OLS regression and exploratory bootstrap mediation are implemented. See [advanced analysis](docs/ADVANCED_ANALYSIS.md). An interactive aggregate-results dashboard is implemented. Build it with the instructions below; public deployment is pending.
+Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. A validated local CSV analysis pipeline and nine synthetic tests are available. Run the commands in [reproducibility guide](docs/REPRODUCIBILITY.md). Advanced item diagnostics, HTMT, VIF, OLS regression and exploratory bootstrap mediation are implemented. See [advanced analysis](docs/ADVANCED_ANALYSIS.md). An interactive aggregate-results dashboard is implemented. Build it with the instructions below; public deployment is pending.
 
 ## Repository organization
 
@@ -63,16 +63,16 @@ Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIO
 - tests/: nine synthetic validation and statistics regression tests.
 - .github/: automated analysis checks.
 - site/: responsive aggregate-results dashboard.
-- scripts/: checksum-verified local source organization and static site build.
-- research/: source manifest and private working-copy instructions.
+- scripts/: static site build utilities.
+- research/: research material access instructions.
 
 ## Privacy and licensing
 
-See [source and data governance](docs/SOURCE_AND_DATA_GOVERNANCE.md). The original archive has no explicit licence declaration. New code may be licensed under MIT by its rights holder; inclusion of material in this repository does not establish rights over an existing manuscript, survey instrument or participant-level dataset. No original source documents or participant-level records are published by this initial commit.
+See [source and data governance](docs/SOURCE_AND_DATA_GOVERNANCE.md). The original archive has no explicit licence declaration. New eligible software and documentation are licensed under [MIT](LICENSE), subject to [license scope](LICENSE_SCOPE.md); inclusion of material in this repository does not establish rights over an existing manuscript, survey instrument or participant-level dataset. No original source documents or participant-level records are published in this repository.
 
 ## Original source organization
 
-See [research source layout](research/README.md) and [source checksums](research/SOURCE_MANIFEST.json). All five original files are preserved locally, byte-for-byte, with a reproducible organization helper. The original documents, CSV and JASP database are excluded from public publication pending authorization.
+See [research materials](research/README.md) for local data access. Use the authorized original CSV with the analysis scripts; private materials are not part of the website or public release.
 
 ## Local research dashboard
 
