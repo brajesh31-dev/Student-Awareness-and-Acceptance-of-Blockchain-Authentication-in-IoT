@@ -7,6 +7,7 @@ The application is a static research showcase. It does not require a server or a
 Use Python 3.11 from the repository root:
 
 ```sh
+python -m pip install -r requirements.txt
 python scripts/build_site.py
 python -m http.server 8000 --directory dist
 ```
@@ -15,7 +16,7 @@ Open http://localhost:8000. The build requires a new dist directory. Remove gene
 
 ## Production deployment
 
-Enable Pages in repository Settings > Pages and choose GitHub Actions as the source. Use the repository Pages workflow when available. Its artifact must consist only of index.html, styles.css, app.js, aggregate.json and .nojekyll. Never upload the entire checkout.
+Enable Pages in repository Settings > Pages and choose GitHub Actions as the source. Use the synthetic-only Pages workflow. Its artifact must consist only of index.html, styles.css, app.js, aggregate.json, LICENSE and .nojekyll. Never upload the entire checkout.
 
 Expected URL (not confirmed live until a deployment passes):
 https://brajesh31-dev.github.io/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/
