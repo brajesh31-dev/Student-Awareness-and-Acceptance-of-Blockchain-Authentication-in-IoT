@@ -53,14 +53,14 @@ The study is cross-sectional. Associations and indirect effects do not by themse
 
 ## Reproducibility
 
-Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. A validated local CSV analysis pipeline and five synthetic regression tests are now available. Run the commands in [reproducibility guide](docs/REPRODUCIBILITY.md). Statistical sensitivity checks and a static aggregate-results dashboard are planned.
+Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. A validated local CSV analysis pipeline and five synthetic regression tests are now available. Run the commands in [reproducibility guide](docs/REPRODUCIBILITY.md). Advanced item diagnostics, HTMT, VIF, OLS regression and exploratory bootstrap mediation are implemented. See [advanced analysis](docs/ADVANCED_ANALYSIS.md). A static aggregate-results dashboard is planned.
 
 ## Repository organization
 
 - data/aggregate/: verified group-level numerical results.
 - docs/: source inventory, data dictionary and research governance.
-- analysis/: local validation and descriptive statistical pipeline.
-- tests/: five synthetic validation and statistics regression tests.
+- analysis/: local validation, descriptive statistics, HTMT, VIF and composite-score regression and mediation.
+- tests/: nine synthetic validation and statistics regression tests.
 - .github/: automated analysis checks.
 - Planned site/: static aggregate-results dashboard.
 
