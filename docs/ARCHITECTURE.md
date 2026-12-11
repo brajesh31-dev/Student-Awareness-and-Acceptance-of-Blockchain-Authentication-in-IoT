@@ -8,7 +8,7 @@ This repository is a statistical research extension, not a blockchain implementa
 
 ```text
 Authorized local Student.zip
-  -> source manifest verification and private extraction
+  -> authorized local CSV access
   -> local CSV validation and score checks
   -> descriptive analysis / advanced diagnostics and OLS
   -> private aggregate JSON output
@@ -24,7 +24,6 @@ Reviewed public aggregate CSVs
 
 | Module | Responsibility | Input/output |
 | --- | --- | --- |
-| scripts/organize_source.py | Byte integrity and local organization | ZIP to private directory |
 | analysis/survey.py | Schema validation, means, alpha, Pearson | Local CSV to local JSON |
 | analysis/advanced.py | Item-total, HTMT, VIF, OLS, bootstrap | Local CSV to local JSON |
 | scripts/build_site.py | Static build | Five reviewed CSVs to dist |
@@ -35,4 +34,4 @@ Reviewed public aggregate CSVs
 
 Keep the source immutable. Validation fails on incomplete rows or invalid scores rather than imputing values. Statistical extensions must be explicitly distinguished from original JASP outputs. The website does not run statistical models or send private inputs over a network. Deployment must upload only dist; do not deploy the repository root.
 
-The source checksum proves integrity only. Local JSON may still require disclosure review, particularly for different or small samples.
+Local JSON may still require disclosure review, particularly for different or small samples.
