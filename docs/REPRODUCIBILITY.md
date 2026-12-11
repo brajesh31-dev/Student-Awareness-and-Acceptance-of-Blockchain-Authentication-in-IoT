@@ -2,7 +2,7 @@
 
 ## Requirements and workflow
 
-Use Python 3.11. The descriptive module uses the standard library; the advanced module requires NumPy and SciPy. Obtain an authorized local copy of Survey Data.csv from the original archive. Keep it outside the public repository or in data/private/. Do not upload the original ZIP, CSV, manuscript, questionnaire or JASP project without applicable permission.
+Use Python 3.11. The descriptive module uses the standard library; the advanced module and public build require NumPy and SciPy. Obtain an authorized local copy of Survey Data.csv from the original archive. Keep it outside the public repository or in data/private/. Do not upload the original ZIP, CSV, manuscript, questionnaire or JASP project without applicable permission.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -24,6 +24,6 @@ For each construct, compute sample size, arithmetic mean, sample standard deviat
 
 ## Verification
 
-The local implementation was executed against the 100-row supplied CSV, with all 37 columns and five composite scores validated. Five synthetic unit tests passed: valid inputs and age normalization, invalid items, inconsistent scores, missing items and constant constructs. The public descriptive statistics match the local output rounded to six decimals. No participant records were uploaded.
+The public build validates independently generated fictional examples. Any authorized empirical analysis is private and is not used by the website.
 
 The advanced pipeline implements VIF, HTMT, OLS and exploratory bootstrap mediation; see [advanced analysis](ADVANCED_ANALYSIS.md). Alternative model specifications and independent CFA remain future work. Preserve JASP results separately rather than treating a different estimator as an exact reproduction.
