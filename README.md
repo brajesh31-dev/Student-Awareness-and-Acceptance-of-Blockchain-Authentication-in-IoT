@@ -141,7 +141,7 @@ The analytical path and presentation path are separate. The web dashboard does n
 | Data interchange | CSV, JSON | Aggregate tables and local analysis exports |
 | Test framework | unittest | Deterministic synthetic regression tests |
 | Automation | GitHub Actions | CI, security analysis and gated deployment |
-| Hosting target | GitHub Pages | Static website; deployment pending |
+| Hosting target | GitHub Pages | Published fictional-only static website |
 
 ## Statistical methodology
 
@@ -200,7 +200,7 @@ The dashboard uses a dark navy and teal research design with responsive layout, 
 | Mediation | Read the conceptual pathway and coefficient table |
 | Methods | Understand the statistical scope and research boundaries |
 
-The interface includes a skip link, semantic navigation, visible keyboard focus, pressed states, status announcements and numeric tables. A full accessibility audit and live deployment verification remain outstanding.
+The interface includes a skip link, semantic navigation, visible keyboard focus, pressed states, status announcements and numeric tables. Local and live Chromium verification passed at 1440×900 and 390×844 on the published release revision. A full independent accessibility audit is outside this verification scope.
 
 ## Quick start
 
@@ -338,7 +338,18 @@ Synthetic tests validate software behavior, not empirical validity or causal inf
 
 ## Deployment
 
-The repository is designed for GitHub Pages only. The build outputs a static dist artifact containing index.html, styles.css, app.js, aggregate.json, LICENSE and .nojekyll. The repository root is not a deployment artifact. Pages is enabled. Run the manual Pages workflow after CI, CodeQL and Security succeed on the exact main revision. Live Chromium verification and release publication remain pending.
+The fictional-only research showcase is published on GitHub Pages. The release tag [v1.0.0](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/releases/tag/v1.0.0) and the verified live deployment both correspond to commit [cb81357](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/commit/cb813571b22b9422c2c386141ea49a942bbdc142).
+
+**[Open the live research dashboard](https://brajesh31-dev.github.io/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/)**
+
+| Release verification | Evidence |
+| --- | --- |
+| Research CI | [Passed](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/actions/runs/48853257852) |
+| CodeQL: Python, JavaScript/TypeScript and Actions | [Passed](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/actions/runs/48853257864) |
+| Dependency audit and redacted secret scanning | [Passed](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/actions/runs/48853257939) |
+| Fictional-only build, Pages deployment and local/live Chromium | [Passed](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/actions/runs/48853677917) |
+
+The local build produces index.html, styles.css, app.js, aggregate.json, LICENSE and .nojekyll. The Pages workflow adds build-info.json for exact-revision verification. The repository root is not a deployment artifact. For future releases, run the manual Pages workflow only after the required checks succeed on the intended commit. Documentation-only updates do not change the existing release tag or trigger a new deployment.
 
 See [deployment guide](docs/DEPLOYMENT.md) for configuration and verification instructions.
 
