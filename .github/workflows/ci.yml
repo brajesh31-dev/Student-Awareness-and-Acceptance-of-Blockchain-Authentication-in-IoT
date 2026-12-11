@@ -20,7 +20,7 @@ jobs:
           python -m pip check
       - name: Compile and test synthetic survey fixtures
         run: |
-          python -m compileall -q analysis tests
+          python -m compileall -q analysis tests scripts
           PYTHONPATH=analysis python -m unittest discover -s tests -v
       - name: Check public aggregate CSV schema
         run: |
@@ -31,4 +31,20 @@ jobs:
               rows = list(csv.DictReader(f))
           assert [r['construct'] for r in rows] == ['SA','PEU','PSB','PU','ACC']
           assert all(int(r['n']) == 100 for r in rows)
+          PY
+      - name: Build aggregate-only research website
+        run: |
+          node --check site/app.js
+          python scripts/build_site.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path('dist')
+          assert {x.name for x in root.iterdir()} == {'index.html','styles.css','app.js','aggregate.json','.nojekyll'}
+          data = json.loads((root/'aggregate.json').read_text())
+          assert len(data['descriptive_statistics']) == 5
+          assert len(data['pearson_correlation']) == 5
+          assert len(data['validity_diagnostics']) == 10
+          assert len(data['vif']) == 4
+          assert len(data['mediation_ols']) == 3
           PY
