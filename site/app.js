@@ -29,19 +29,20 @@ async function init(){
   const response=await fetch("aggregate.json");
   if(!response.ok) throw Error("Aggregate data could not be loaded");
   const data=await response.json();
+  if (data.provenance !== "fictional-seeded-fixture; no empirical data") throw Error("Unexpected data source");
   for(const k of datasets){if(!Array.isArray(data[k])||!data[k].length)throw Error("Missing aggregate dataset");}
   const descriptive=data.descriptive_statistics;
   table("construct-table",descriptive);table("correlation-table",data.pearson_correlation);
   table("htmt-table",data.validity_diagnostics);table("vif-table",data.vif);table("mediation-table",data.mediation_ols);
   bars("htmt-chart",data.validity_diagnostics,"pair","htmt",1.1,true);
-  bars("vif-chart",data.vif,"construct","vif",75,true);
+  bars("vif-chart",data.vif,"construct","vif",Math.max(2,...data.vif.map(row=>Number(row.vif))),true);
   const limits={mean:5,cronbach_alpha:1,sd:2};
   function choose(metric){
     bars("construct-chart",descriptive,"construct",metric,limits[metric]);
     document.querySelectorAll("[data-metric]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.metric===metric)));
-    select("status").textContent="Aggregate results loaded. Showing "+metric.replaceAll("_"," ")+".";
+    select("status").textContent="Fictional results loaded. Showing "+metric.replaceAll("_"," ")+".";
   }
   document.querySelectorAll("[data-metric]").forEach(b=>b.addEventListener("click",()=>choose(b.dataset.metric)));
   choose("mean");
 }
-init().catch(()=>{select("status").textContent="Unable to load aggregate results. Consult the repository's CSV tables.";});
+init().catch(()=>{select("status").textContent="Unable to load fictional results. See the repository’s build instructions.";});
