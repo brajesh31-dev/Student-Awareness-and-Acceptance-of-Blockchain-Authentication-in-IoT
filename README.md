@@ -4,7 +4,7 @@
 
 <img src="assets/banner.svg" alt="Blockchain authentication in IoT — student acceptance research banner" width="100%">
 
-**An empirical technology acceptance study, reproducible statistical analysis toolkit and interactive research showcase.**
+**Research software for technology acceptance surveys, reproducible statistical analysis and a fictional showcase.**
 
 [![Research checks](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -12,7 +12,7 @@
 [![SciPy](https://img.shields.io/badge/SciPy-Statistics-8CAAE6?logo=scipy)](https://scipy.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0d9488.svg)](LICENSE_SCOPE.md)
 
-[![Survey responses](https://img.shields.io/badge/Survey%20responses-100-0d9488)](#study-design-and-dataset)
+[![Dataset: fictional](https://img.shields.io/badge/Data-fictional-0d9488)](#study-design-and-dataset)
 [![Questionnaire items](https://img.shields.io/badge/Likert%20items-25-0d9488)](#measurement-constructs)
 [![Constructs](https://img.shields.io/badge/Constructs-5-0d9488)](#measurement-constructs)
 [![Research dashboard](https://img.shields.io/badge/Dashboard-Static%20web-273e55)](#interactive-research-dashboard)
@@ -39,7 +39,7 @@
 
 Blockchain-based authentication is a proposed approach to managing trust, identity and verification in connected environments. Technical capability alone does not establish whether prospective users understand, trust or accept a technology. This research examines student perceptions of blockchain authentication in Internet of Things applications using five constructs adapted to a technology acceptance framework.
 
-The repository provides reproducible local statistical utilities, aggregate research evidence, validity diagnostics, exploratory composite-score regression and mediation, and an interactive web showcase. It extends an existing survey study without changing its original records, questionnaire, manuscript or reported hypotheses.
+The repository provides reproducible local statistical utilities, fictional demonstration aggregates, validity diagnostics, exploratory composite-score regression and mediation, and an interactive web showcase. It extends an existing survey study without changing its original records, questionnaire, manuscript or reported hypotheses.
 
 > **Scope:** This is research software for analyzing attitudes and acceptance. It is not a production blockchain, authentication protocol, smart contract, network security product or survey collection platform.
 
@@ -47,32 +47,26 @@ The repository provides reproducible local statistical utilities, aggregate rese
 
 | Objective | Analytical approach | Evidence |
 | --- | --- | --- |
-| Describe awareness and perceptions | Composite means, medians and standard deviations | [Descriptive table](data/aggregate/descriptive_statistics.csv) |
-| Evaluate item consistency | Cronbach's alpha and corrected item-total correlations | [Reliability summary](data/aggregate/construct_summary.csv) |
-| Examine linear associations | Pearson correlation matrix | [Correlation table](data/aggregate/pearson_correlation.csv) |
-| Investigate construct overlap | Heterotrait-monotrait ratio (HTMT) | [HTMT table](data/aggregate/validity_diagnostics.csv) |
-| Identify predictor instability | Variance inflation factors (VIF) | [VIF table](data/aggregate/vif.csv) |
-| Explore statistical indirect pathways | Composite-score OLS and percentile bootstrap | [Mediation results](data/aggregate/mediation_ols.csv) |
+| Describe awareness and perceptions | Composite means, medians and standard deviations | [Fictional demo](docs/RESULTS.md) |
+| Evaluate item consistency | Cronbach's alpha and corrected item-total correlations | [Fictional demo](docs/RESULTS.md) |
+| Examine linear associations | Pearson correlation matrix | [Fictional demo](docs/RESULTS.md) |
+| Investigate construct overlap | Heterotrait-monotrait ratio (HTMT) | [Fictional demo](docs/RESULTS.md) |
+| Identify predictor instability | Variance inflation factors (VIF) | [Fictional demo](docs/RESULTS.md) |
+| Explore statistical indirect pathways | Composite-score OLS and percentile bootstrap | [Fictional demo](docs/RESULTS.md) |
 
 ## Study design and dataset
 
-| Property | Value |
-| --- | --- |
-| Research design | Cross-sectional quantitative survey |
-| Observations | 100 |
-| CSV columns | 37 |
-| Background fields | 7 |
-| Questionnaire items | 25 |
-| Construct score fields | 5 |
-| Response scale | 1–5, from strongly disagree to strongly agree |
-| Missing cells in the supplied CSV | 0 |
-| Scoring | Arithmetic mean of five items per construct |
-| Original statistical environment | JASP 0.18.3 |
-| Public data | Group-level aggregate tables |
+The underlying research question concerns student awareness and acceptance of blockchain authentication in IoT. The software models survey-style measurements, but this repository does not distribute the empirical study, source figures or respondent data.
 
-The background fields describe age, gender, level of study, academic programme, year of study, previous blockchain knowledge and understanding of IoT. The analysis verifies the expected schema and score consistency before calculating statistics. A documented in-memory normalization handles inconsistent age separators. Other categories are not silently merged or inferred.
+| Setting | Public demonstration |
+|---|---|
+| Source | Independent, seeded fictional item generator |
+| Records | 64 fictional rows generated in memory; none checked in or deployed |
+| Measurement | Five ordinal items per construct; item scores are averaged |
+| Delivery | Descriptive and model summaries only |
+| Interpretation | Software demonstration, not evidence about real students |
 
-See the [data dictionary](docs/DATA_DICTIONARY.md) for exact column names and the [reproducibility guide](docs/REPRODUCIBILITY.md) for authorized local-data usage.
+The generator has no file input and is not fitted to the empirical study. For authorized offline work, the separate analysis CLIs can accept a local survey in the [documented format](docs/DATA_DICTIONARY.md).
 
 ## Measurement constructs
 
@@ -110,7 +104,7 @@ This diagram represents the analyzed statistical specification. The arrows encod
 | Exploratory mediation | Direct and indirect pathways, row bootstrap, fixed seed and explicit invalid-resample handling |
 | Local CLI | Non-overwriting aggregate JSON exports |
 | Dashboard | Interactive metric switching, correlation table, HTMT and VIF charts, mediation table |
-| Static build | Explicit allowlist of reviewed aggregate CSVs |
+| Static build | Independent fixture generation and an explicit deployment allowlist |
 | Quality assurance | Nine synthetic regression tests, numerical dependency installation, compilation, JavaScript syntax and artifact checks |
 | Governance | MIT for eligible software, contribution policy, research integrity, accessibility and security documentation |
 
@@ -125,13 +119,13 @@ flowchart TD
     C --> F["Local aggregate JSON"]
     E --> F
     F --> G["Researcher review"]
-    G --> H["Reviewed aggregate CSVs"]
+    G --> H["Seeded fictional item scores"]
     H --> I["Static site builder"]
     I --> J["HTML, CSS, JavaScript, aggregate JSON"]
     J --> K["Browser / planned GitHub Pages"]
 ```
 
-The analytical path and presentation path are separate. The web dashboard does not accept survey submissions, perform authentication, train a model or read respondent-level data. It renders previously reviewed aggregate values. The build consumes only five named CSV tables and three static source files.
+The analytical path and presentation path are separate. The web dashboard does not accept survey submissions, perform authentication, train a model or read respondent-level data. It renders aggregate values computed solely from fictional item scores. The build reads only the static source files and license; the fixture generator takes no input dataset.
 
 [Full architecture documentation](docs/ARCHITECTURE.md)
 
@@ -159,62 +153,24 @@ The analytical path and presentation path are separate. The web dashboard does n
 6. **Estimate regression:** Regress perceived usefulness on SA, PEU and PSB; regress acceptance on those predictors with and without PU.
 7. **Assess collinearity:** Compute VIF by regressing each acceptance predictor on the remaining predictors.
 8. **Explore mediation:** Multiply the relevant a path by the mediator-to-outcome coefficient. Use a fixed-seed complete-row bootstrap for percentile intervals.
-9. **Review and present:** Review aggregate evidence, disclose limitations and publish the selected group-level results in the static showcase.
+9. **Review and present:** Report the software’s limitations and generate the fictional demonstration separately from authorized offline analysis.
 
 The new implementation is composite-score OLS, not an independent replication of the original JASP latent-factor analysis.
 
 ## Research results
 
-![Research diagnostics: internal consistency and variance inflation factors](assets/research-diagnostics.svg)
+This section documents **simulated outputs only**. Real-study results and underlying participant materials are excluded from this public version. Build the showcase locally to regenerate the fictional aggregate JSON from its fixed seed.
 
-The figure contrasts high internal consistency with substantial multicollinearity; neither should be interpreted in isolation.
+![Illustration of fictional public demo stages](assets/research-diagnostics.svg)
 
-### Descriptive statistics and internal consistency
+| Public panel | What it demonstrates |
+|---|---|
+| Descriptive statistics | Mean, median, spread and internal consistency for each fictional construct |
+| Pearson correlation | Pairwise linear association across the fictional construct scores |
+| Measurement diagnostics | HTMT and VIF calculation and interpretation |
+| Exploratory mediation | Products of unstandardized OLS coefficients and row-bootstrap intervals |
 
-| Construct | N | Mean | SD | Median | Cronbach's α |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| SA | 100 | 3.000 | 1.332 | 2.900 | 0.964 |
-| PEU | 100 | 3.008 | 1.313 | 2.900 | 0.963 |
-| PSB | 100 | 3.102 | 1.303 | 3.100 | 0.944 |
-| PU | 100 | 3.034 | 1.295 | 3.100 | 0.947 |
-| ACC | 100 | 3.080 | 1.280 | 3.400 | 0.936 |
-
-All five alpha estimates exceed 0.93. This describes high internal consistency in the observed sample; it does not establish distinct or unidimensional constructs.
-
-### Pearson correlation matrix
-
-| | SA | PEU | PSB | PU | ACC |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| SA | 1.0000 | 0.9916 | 0.9314 | 0.9833 | 0.9430 |
-| PEU | 0.9916 | 1.0000 | 0.9276 | 0.9831 | 0.9358 |
-| PSB | 0.9314 | 0.9276 | 1.0000 | 0.9544 | 0.9742 |
-| PU | 0.9833 | 0.9831 | 0.9544 | 1.0000 | 0.9640 |
-| ACC | 0.9430 | 0.9358 | 0.9742 | 0.9640 | 1.0000 |
-
-### Discriminant validity and multicollinearity
-
-All ten HTMT ratios exceed the commonly used 0.90 heuristic. The maximum SA–PEU correlation among the predictor pairs is approximately 0.9916, and all four acceptance predictors exceed VIF 10.
-
-| Predictor | VIF | Diagnostic |
-| --- | ---: | --- |
-| SA | 68.42 | Substantial collinearity |
-| PEU | 69.01 | Substantial collinearity |
-| PSB | 11.68 | Substantial collinearity |
-| PU | 52.46 | Substantial collinearity |
-
-These results indicate that the measurement structure and individual conditional coefficients require further scrutiny rather than being treated as evidence of superior predictive validity.
-
-### Exploratory mediation
-
-| Predictor | Direct estimate | Indirect estimate | Total estimate | Indirect 95% percentile interval |
-| --- | ---: | ---: | ---: | --- |
-| SA | 0.225 | 0.154 | 0.379 | [0.036, 0.363] |
-| PEU | −0.335 | 0.206 | −0.128 | [0.047, 0.404] |
-| PSB | 0.575 | 0.140 | 0.716 | [0.044, 0.262] |
-
-The documented exploratory bootstrap uses seed 42 and 2,000 attempted resamples, with 1,979 valid iterations. Intervals are conditional on valid fits. The opposite signs of the PEU direct and indirect estimates should be interpreted in the context of the very high predictor correlations.
-
-[Detailed numerical results](docs/RESULTS.md) · [Advanced analysis methodology](docs/ADVANCED_ANALYSIS.md)
+The stats deliberately describe generated fixtures, not observed students. See [demonstration outputs](docs/RESULTS.md) for the data boundary and reproduction commands.
 
 ## Interpretation and limitations
 
@@ -270,6 +226,7 @@ python -m pip check
 ### 2. Preview the research website without private data
 
 ```bash
+python -m pip install -r requirements.txt
 python scripts/build_site.py
 python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
@@ -315,14 +272,6 @@ Both analysis commands reject an existing output filename. Advanced analysis req
 ├── assets/
 │   ├── banner.svg
 │   └── research-diagnostics.svg
-├── data/
-│   └── aggregate/
-│       ├── construct_summary.csv
-│       ├── descriptive_statistics.csv
-│       ├── pearson_correlation.csv
-│       ├── validity_diagnostics.csv
-│       ├── vif.csv
-│       └── mediation_ols.csv
 ├── docs/
 ├── research/
 │   └── README.md
@@ -370,10 +319,11 @@ python -m pip check
 PYTHONPATH=analysis python -m unittest discover -s tests -v
 python -m compileall -q analysis scripts tests
 node --check site/app.js
+python -m pip install -r requirements.txt
 python scripts/build_site.py
 ```
 
-For PowerShell, set `$env:PYTHONPATH = "analysis"` before the unittest command. The nine synthetic tests cover valid and invalid survey inputs, score verification, age normalization, constant constructs, a known OLS slope, rank deficiency, deterministic bootstrap calculations and minimum sample size. CI also checks aggregate dimensions and the static artifact inventory.
+For PowerShell, set `$env:PYTHONPATH = "analysis"` before the unittest command. The nine synthetic tests cover valid and invalid survey inputs, score verification, age normalization, constant constructs, a known OLS slope, rank deficiency, deterministic bootstrap calculations and minimum sample size. CI verifies deterministic fictional aggregates, dimensions and the static artifact inventory.
 
 | Verification area | Evidence |
 | --- | --- |
@@ -387,13 +337,13 @@ Synthetic tests validate software behavior, not empirical validity or causal inf
 
 ## Deployment
 
-The repository is designed for GitHub Pages only. The build outputs a static dist artifact containing index.html, styles.css, app.js, aggregate.json and .nojekyll. The repository root is not a deployment artifact. Pages activation, live Chromium verification and release publication are still pending at the time of this README update.
+The repository is designed for GitHub Pages only. The build outputs a static dist artifact containing index.html, styles.css, app.js, aggregate.json, LICENSE and .nojekyll. The repository root is not a deployment artifact. Pages activation, live Chromium verification and release publication are still pending at the time of this README update.
 
 See [deployment guide](docs/DEPLOYMENT.md) for configuration and verification instructions.
 
 ## Privacy and security
 
-The public repository includes aggregate findings rather than respondent-level survey records. The original manuscript, instrument, CSV, JASP project and PDF report retain their applicable rights and privacy conditions. The static website does not collect personal information or accept survey uploads. Do not publish private CSV files, JASP databases or credentials in issues, pull requests or generated site artifacts.
+The public repository and showcase use fictional demonstration aggregates only. Neither empirical results nor respondent-level records ship with this edition. The original manuscript, instrument, CSV, JASP project and PDF report retain their applicable rights and privacy conditions. The static website does not collect personal information or accept survey uploads. Do not publish private CSV files, JASP databases or credentials in issues, pull requests or generated site artifacts.
 
 [Security policy](SECURITY.md) · [Data governance](docs/SOURCE_AND_DATA_GOVERNANCE.md) · [Accessibility](ACCESSIBILITY.md)
 
