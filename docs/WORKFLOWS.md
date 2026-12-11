@@ -1,6 +1,6 @@
 # Repository automation
 
-The CI workflow runs on pushes to main, pull requests and manual invocation. It installs bounded numerical dependencies, runs pip check, compiles Python, executes synthetic unit tests, validates public aggregate CSVs and verifies the static build's exact file allowlist.
+The CI workflow runs on pushes to main, pull requests and manual invocation. It installs bounded numerical dependencies, runs pip check, compiles Python, executes synthetic unit tests, validates deterministic fictional aggregate generation and verifies the static build's exact file allowlist.
 
 CodeQL should analyze Python and JavaScript. Dependabot should propose pip and GitHub Actions updates for review. A Pages workflow should build and deploy only dist, and test the live page separately. See the workflow files and actual Actions run conclusions for implementation and evidence.
 
