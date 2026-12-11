@@ -53,13 +53,16 @@ The study is cross-sectional. Associations and indirect effects do not by themse
 
 ## Reproducibility
 
-Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. The next development stage will add a validated local CSV analysis pipeline, synthetic fixtures, statistical sensitivity checks and a static aggregate-results dashboard.
+Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. A validated local CSV analysis pipeline and five synthetic regression tests are now available. Run the commands in [reproducibility guide](docs/REPRODUCIBILITY.md). Statistical sensitivity checks and a static aggregate-results dashboard are planned.
 
 ## Repository organization
 
 - data/aggregate/: verified group-level numerical results.
 - docs/: source inventory, data dictionary and research governance.
-- Planned analysis/, tests/, site/ and .github/: reproducible analysis, verification and GitHub Pages.
+- analysis/: local validation and descriptive statistical pipeline.
+- tests/: five synthetic validation and statistics regression tests.
+- .github/: automated analysis checks.
+- Planned site/: static aggregate-results dashboard.
 
 ## Privacy and licensing
 
