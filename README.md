@@ -1,0 +1,66 @@
+# Student Awareness and Acceptance of Blockchain Authentication in IoT
+
+**Quantitative survey analysis · Technology Acceptance Model · Reliability · Correlation · Mediation**
+
+Maintained by [Brajesh Kumar](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com)
+
+## Contents
+
+- [Research overview](#research-overview)
+- [Study design](#study-design)
+- [Constructs](#constructs)
+- [Verified results](#verified-results)
+- [Statistical limitations](#statistical-limitations)
+- [Reproducibility](#reproducibility)
+- [Repository organization](#repository-organization)
+- [Privacy and licensing](#privacy-and-licensing)
+
+## Research overview
+
+This repository documents and extends an existing quantitative study of student awareness and acceptance of blockchain-based authentication frameworks in Internet of Things applications. It focuses on human perceptions of technology rather than implementing a blockchain authentication protocol. The source archive contains a manuscript, questionnaire, CSV survey, JASP project and statistical report. This public foundation preserves verified aggregate evidence and separates new analysis from the original reported results.
+
+## Study design
+
+The supplied CSV contains 100 responses and 37 columns: seven background variables, 25 five-point Likert-scale questionnaire items and five calculated construct scores. There are no missing CSV cells. All 25 item columns contain values within 1–5. Each stored construct score matches the arithmetic mean of its five associated items. The archive does not establish permission to redistribute participant-level responses.
+
+## Constructs
+
+| Symbol | Construct | Items |
+| --- | --- | --- |
+| SA | Student awareness | SA1–SA5 |
+| PEU | Perceived ease of use | PEU1–PEU5 |
+| PSB | Perceived security benefits | PSB1–PSB5 |
+| PU | Perceived usefulness | PU1–PU5 |
+| ACC | Acceptance | ACC1–ACC5 |
+
+## Verified results
+
+Recalculated from the supplied CSV:
+
+| Construct | Mean | Cronbach's alpha |
+| --- | ---: | ---: |
+| SA | 3.000 | 0.964031 |
+| PEU | 3.008 | 0.962841 |
+| PSB | 3.102 | 0.943715 |
+| PU | 3.034 | 0.947148 |
+| ACC | 3.080 | 0.936099 |
+
+The sample Pearson correlation between SA and PEU is approximately 0.9916. This unusually high association requires careful discriminant-validity and multicollinearity review. The five construct means and reliability coefficients are provided as [aggregate data](data/aggregate/construct_summary.csv).
+
+## Statistical limitations
+
+The study is cross-sectional. Associations and indirect effects do not by themselves establish causal mechanisms. High Cronbach's alpha does not prove unidimensionality or discriminant validity. Strongly correlated predictors can make individual regression coefficients unstable. The sample is not established as representative of all students or IoT users. Preserve the original reported hypotheses and estimates, and label any independently calculated extension.
+
+## Reproducibility
+
+Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. The next development stage will add a validated local CSV analysis pipeline, synthetic fixtures, statistical sensitivity checks and a static aggregate-results dashboard.
+
+## Repository organization
+
+- data/aggregate/: verified group-level numerical results.
+- docs/: source inventory, data dictionary and research governance.
+- Planned analysis/, tests/, site/ and .github/: reproducible analysis, verification and GitHub Pages.
+
+## Privacy and licensing
+
+See [source and data governance](docs/SOURCE_AND_DATA_GOVERNANCE.md). The original archive has no explicit licence declaration. New code may be licensed under MIT by its rights holder; inclusion of material in this repository does not establish rights over an existing manuscript, survey instrument or participant-level dataset. No original source documents or participant-level records are published by this initial commit.
