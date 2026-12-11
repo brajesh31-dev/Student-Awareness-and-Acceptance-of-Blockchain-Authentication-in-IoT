@@ -14,4 +14,4 @@ Keep original reported results distinct from independently recomputed statistics
 
 ## Licensing
 
-The planned MIT licence applies only to new eligible code and documentation for which the maintainer holds rights. Existing research materials, survey responses and software dependencies retain their applicable rights. Confirm scope before release.
+The [MIT licence](../LICENSE) applies only to new eligible code and documentation for which the maintainer holds rights. Existing research materials, survey responses and software dependencies retain their applicable rights. See [license scope](../LICENSE_SCOPE.md).
