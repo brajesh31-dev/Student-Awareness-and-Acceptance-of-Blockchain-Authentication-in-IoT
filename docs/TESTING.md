@@ -17,6 +17,6 @@ CI also validates aggregate schema and the exact deployment artifact contents. T
 
 ## Additional manual gates
 
-In an authorized private environment, organize the exact source archive, run both CLI analyses and compare aggregate outputs with the committed tables using documented precision. Record environment, seed, valid draw count and differences. Keep respondent-level data out of logs.
+In an authorized private environment, run both CLI analyses on the authorized local CSV and compare aggregate outputs with the committed tables using documented precision. Record environment, seed, valid draw count and differences. Keep respondent-level data out of logs.
 
 For the dashboard, check HTTP loading, three metric buttons, five construct rows, ten HTMT rows, four VIF rows, three mediation rows, mobile overflow, keyboard navigation and runtime errors. Live browser verification is pending until deployment is configured. CodeQL and dependency alerts must be reviewed separately; passing CI is not proof of zero defects.
