@@ -6,7 +6,7 @@ Brajesh Kumar maintains the new research repository. The original ZIP contains a
 
 ## Public release policy
 
-Do not upload original manuscript or questionnaire files until their redistribution permissions and attribution requirements are established. Treat the CSV and JASP project as restricted because they may contain individual responses. Do not assume that the absence of names makes data anonymous. A public source archive must exclude these materials unless consent, data governance and copyright requirements permit redistribution. Avoid small-cell reporting and cross-tabulations; publish only disclosure-reviewed aggregates.
+Do not upload original manuscript or questionnaire files until their redistribution permissions and attribution requirements are established. Treat the CSV and JASP project as restricted because they may contain individual responses. Do not assume that the absence of names makes data anonymous. A public source archive must exclude these materials unless consent, data governance and copyright requirements permit redistribution. Avoid small-cell reporting and cross-tabulations; this edition publishes fictional aggregates only. Real empirical results stay outside the public release.
 
 ## Research evidence
 
