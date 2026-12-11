@@ -1,13 +1,20 @@
 # Repository automation
 
-The CI workflow runs on pushes to main, pull requests and manual invocation. It installs bounded numerical dependencies, runs pip check, compiles Python, executes synthetic unit tests, validates deterministic fictional aggregate generation and verifies the static build's exact file allowlist.
+All workflows use the repository's current code and fictional fixtures only. No original survey files or empirical results are required.
 
-CodeQL should analyze Python and JavaScript. Dependabot should propose pip and GitHub Actions updates for review. A Pages workflow should build and deploy only dist, and test the live page separately. See the workflow files and actual Actions run conclusions for implementation and evidence.
+| Workflow | Trigger | Verification |
+| --- | --- | --- |
+| [Survey analysis checks](../.github/workflows/ci.yml) | Push to main, pull request, manual | Dependency installation, pip check, nine synthetic tests, Python and JavaScript syntax, deterministic fictional artifact and exact file inventory |
+| [CodeQL](../.github/workflows/codeql.yml) | Push, pull request, weekly, manual | Python, JavaScript/TypeScript and Actions analysis; SARIF must contain no findings |
+| [Security](../.github/workflows/security.yml) | Push, pull request, weekly, manual | pip-audit of installed dependencies and redacted Gitleaks scan of reachable Git history |
+| [Publish fictional survey demo](../.github/workflows/pages.yml) | Manual dispatch on main | Exact-commit CI, CodeQL and Security gate, local Chromium test, Pages deployment, live Chromium test |
+
+## Deployment gate
+
+Run the Pages workflow only after all three push-triggered checks succeed on the same main commit. The build independently enforces this condition using the Actions API. It generates fictional aggregates from a fixed seed and checks an explicit artifact allowlist. The workflow writes build-info.json with the Git SHA and fictional-only scope. Both local and live browser tests verify the expected revision, five tables, keyboard metric switching, desktop/mobile layout, JavaScript errors and unexpected external requests.
 
 ## Maintenance rules
 
-Review each dependency diff and check compatibility on its current commit before merging. Do not merge unsupported Python or NumPy updates merely because a version is newer. Keep read-only permissions by default, limiting Pages deployment permissions to its deployment job. Do not expose secrets or private source archives to workflows.
+Scheduled security scanning is implemented; automated Dependabot PR creation is not currently configured. Review dependency changes explicitly, preserve compatibility with Python 3.11, and keep only main for normal development. The deployment job alone receives Pages and OpenID write permissions. Never include original survey records or original study materials in Actions inputs or logs.
 
-## Release verification
-
-Use the exact final main revision for required checks, verify Pages and native security alerts, resolve outstanding PRs and safely clean obsolete branches. The absence of alerts cannot be inferred from a successful CodeQL job.
+A successful scan does not establish absence of all vulnerabilities; review native alerts separately where available. Do not claim release completion until the live checks and release publication are verified.
