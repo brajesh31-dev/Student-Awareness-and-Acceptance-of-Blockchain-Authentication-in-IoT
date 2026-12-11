@@ -53,7 +53,7 @@ The study is cross-sectional. Associations and indirect effects do not by themse
 
 ## Reproducibility
 
-Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. A validated local CSV analysis pipeline and five synthetic regression tests are now available. Run the commands in [reproducibility guide](docs/REPRODUCIBILITY.md). Advanced item diagnostics, HTMT, VIF, OLS regression and exploratory bootstrap mediation are implemented. See [advanced analysis](docs/ADVANCED_ANALYSIS.md). A static aggregate-results dashboard is planned.
+Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIONARY.md). Original source files remain local; do not publish identifiable responses or JASP objects containing individual records without authorization. A validated local CSV analysis pipeline and five synthetic regression tests are now available. Run the commands in [reproducibility guide](docs/REPRODUCIBILITY.md). Advanced item diagnostics, HTMT, VIF, OLS regression and exploratory bootstrap mediation are implemented. See [advanced analysis](docs/ADVANCED_ANALYSIS.md). An interactive aggregate-results dashboard is implemented. Build it with the instructions below; public deployment is pending.
 
 ## Repository organization
 
@@ -62,8 +62,25 @@ Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIO
 - analysis/: local validation, descriptive statistics, HTMT, VIF and composite-score regression and mediation.
 - tests/: nine synthetic validation and statistics regression tests.
 - .github/: automated analysis checks.
-- Planned site/: static aggregate-results dashboard.
+- site/: responsive aggregate-results dashboard.
+- scripts/: checksum-verified local source organization and static site build.
+- research/: source manifest and private working-copy instructions.
 
 ## Privacy and licensing
 
 See [source and data governance](docs/SOURCE_AND_DATA_GOVERNANCE.md). The original archive has no explicit licence declaration. New code may be licensed under MIT by its rights holder; inclusion of material in this repository does not establish rights over an existing manuscript, survey instrument or participant-level dataset. No original source documents or participant-level records are published by this initial commit.
+
+## Original source organization
+
+See [research source layout](research/README.md) and [source checksums](research/SOURCE_MANIFEST.json). All five original files are preserved locally, byte-for-byte, with a reproducible organization helper. The original documents, CSV and JASP database are excluded from public publication pending authorization.
+
+## Local research dashboard
+
+From a fresh checkout, run:
+
+```sh
+python scripts/build_site.py
+python -m http.server 8000 --directory dist
+```
+
+Open http://localhost:8000. The static build contains only the three website files, a JSON document generated from five explicitly allowlisted aggregate CSVs and a .nojekyll marker. It never reads respondent-level records. Remove the generated dist directory before rebuilding. GitHub Pages deployment and live-browser verification remain pending.
