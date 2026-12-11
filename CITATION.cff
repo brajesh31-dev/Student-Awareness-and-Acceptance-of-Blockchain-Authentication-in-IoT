@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the independently developed analysis software, cite this repository. For the underlying study, cite its original authors and manuscript separately."
+title: "Student Awareness and Acceptance of Blockchain Authentication in IoT"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Brajesh
+repository-code: "https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT"
+license: MIT
+keywords:
+  - technology acceptance
+  - blockchain authentication
+  - Internet of Things
+  - survey analysis
+  - reproducibility
