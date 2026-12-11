@@ -4,6 +4,6 @@ The MIT license in LICENSE applies to independently authored software and associ
 
 The supplied research manuscript, questionnaire, statistical PDF, original CSV and JASP project are not distributed in this public repository. Their respective copyright, attribution, consent and redistribution conditions remain applicable.
 
-Aggregate numerical findings are reproduced as research evidence. Their inclusion does not constitute a license to redistribute the underlying responses or original research materials. NumPy, SciPy and other tools are separately licensed by their respective rights holders. Contributions must preserve all applicable notices and license terms.
+Public examples are generated fiction, not empirical findings. No rights are granted over underlying responses or original research materials. NumPy, SciPy and other tools are separately licensed by their respective rights holders. Contributions must preserve all applicable notices and license terms.
 
 Before distributing any additional source artifact, establish the required rights and privacy authorization. See [data governance](docs/SOURCE_AND_DATA_GOVERNANCE.md).
