@@ -21,3 +21,7 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 .DS_Store
+
+# Generated website and private working copy
+/dist/
+/private-study/
