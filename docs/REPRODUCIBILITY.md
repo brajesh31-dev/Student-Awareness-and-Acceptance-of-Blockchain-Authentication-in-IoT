@@ -2,11 +2,13 @@
 
 ## Requirements and workflow
 
-The initial pipeline uses only Python's standard library (Python 3.10 or later). Obtain an authorized local copy of Survey Data.csv from the original archive. Keep it outside the public repository or in data/private/. Do not upload the original ZIP, CSV, manuscript, questionnaire or JASP project without applicable permission.
+Use Python 3.11. The descriptive module uses the standard library; the advanced module requires NumPy and SciPy. Obtain an authorized local copy of Survey Data.csv from the original archive. Keep it outside the public repository or in data/private/. Do not upload the original ZIP, CSV, manuscript, questionnaire or JASP project without applicable permission.
 
 ```sh
+python -m pip install -r requirements.txt
 mkdir -p runs
 python analysis/survey.py "/path/to/Survey Data.csv" --output runs/aggregate.json
+python analysis/advanced.py "/path/to/Survey Data.csv" --output runs/advanced.json
 PYTHONPATH=analysis python -m unittest discover -s tests -v
 ```
 
@@ -24,4 +26,4 @@ For each construct, compute sample size, arithmetic mean, sample standard deviat
 
 The local implementation was executed against the 100-row supplied CSV, with all 37 columns and five composite scores validated. Five synthetic unit tests passed: valid inputs and age normalization, invalid items, inconsistent scores, missing items and constant constructs. The public descriptive statistics match the local output rounded to six decimals. No participant records were uploaded.
 
-Further work: VIF, regression sensitivity analysis, mediation and independent validity assessment. Preserve JASP results separately rather than treating a different estimator as an exact reproduction.
+The advanced pipeline implements VIF, HTMT, OLS and exploratory bootstrap mediation; see [advanced analysis](ADVANCED_ANALYSIS.md). Alternative model specifications and independent CFA remain future work. Preserve JASP results separately rather than treating a different estimator as an exact reproduction.
