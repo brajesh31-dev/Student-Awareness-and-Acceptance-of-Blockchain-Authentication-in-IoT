@@ -118,11 +118,11 @@ flowchart TD
     D --> E["Exploratory bootstrap mediation"]
     C --> F["Local aggregate JSON"]
     E --> F
-    F --> G["Researcher review"]
-    G --> H["Seeded fictional item scores"]
+    F --> G["Private researcher review"]
+    H["Independent seeded fictional item scores"]
     H --> I["Static site builder"]
     I --> J["HTML, CSS, JavaScript, aggregate JSON"]
-    J --> K["Browser / planned GitHub Pages"]
+    J --> K["Browser / GitHub Pages"]
 ```
 
 The analytical path and presentation path are separate. The web dashboard does not accept survey submissions, perform authentication, train a model or read respondent-level data. It renders aggregate values computed solely from fictional item scores. The build reads only the static source files and license; the fixture generator takes no input dataset.
@@ -140,8 +140,8 @@ The analytical path and presentation path are separate. The web dashboard does n
 | Presentation | HTML5, CSS, JavaScript | Responsive interactive research interface |
 | Data interchange | CSV, JSON | Aggregate tables and local analysis exports |
 | Test framework | unittest | Deterministic synthetic regression tests |
-| Automation | GitHub Actions | CI and artifact verification |
-| Hosting target | GitHub Pages | Static website, pending configuration |
+| Automation | GitHub Actions | CI, security analysis and gated deployment |
+| Hosting target | GitHub Pages | Static website; deployment pending |
 
 ## Statistical methodology
 
@@ -264,7 +264,7 @@ Both analysis commands reject an existing output filename. Advanced analysis req
 .
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
-│   ├── workflows/ci.yml
+│   ├── workflows/
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── analysis/
 │   ├── survey.py
@@ -276,7 +276,8 @@ Both analysis commands reject an existing output filename. Advanced analysis req
 ├── research/
 │   └── README.md
 ├── scripts/
-│   └── build_site.py
+│   ├── build_site.py
+│   └── check_browser.py
 ├── site/
 │   ├── index.html
 │   ├── styles.css
@@ -337,7 +338,7 @@ Synthetic tests validate software behavior, not empirical validity or causal inf
 
 ## Deployment
 
-The repository is designed for GitHub Pages only. The build outputs a static dist artifact containing index.html, styles.css, app.js, aggregate.json, LICENSE and .nojekyll. The repository root is not a deployment artifact. Pages activation, live Chromium verification and release publication are still pending at the time of this README update.
+The repository is designed for GitHub Pages only. The build outputs a static dist artifact containing index.html, styles.css, app.js, aggregate.json, LICENSE and .nojekyll. The repository root is not a deployment artifact. Pages is enabled. Run the manual Pages workflow after CI, CodeQL and Security succeed on the exact main revision. Live Chromium verification and release publication remain pending.
 
 See [deployment guide](docs/DEPLOYMENT.md) for configuration and verification instructions.
 
