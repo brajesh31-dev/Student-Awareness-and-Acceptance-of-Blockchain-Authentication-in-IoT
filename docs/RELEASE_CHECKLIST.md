@@ -3,8 +3,8 @@
 Proposed first release: v1.0.0, subject to verification. No release is claimed by this document.
 
 - [ ] Confirm public file inventory and source/consent boundaries.
-- [ ] Recompute public aggregates privately against the authorized original CSV.
-- [ ] Confirm numerical differences and statistical limitations are documented.
+- [ ] Rebuild the seeded fictional aggregates twice and require identical output.
+- [ ] Confirm that no empirical figures or research assets appear in the release tree or Pages artifact.
 - [ ] Verify all internal documentation links.
 - [ ] Run CI and inspect the latest final-commit results.
 - [ ] Review native security alerts and dependency PRs.
