@@ -5,7 +5,7 @@ Changes are grouped by release. No GitHub release has yet been published.
 ## Unreleased
 
 ### Added
-- Source inventory and checksum-verified private organization helper.
+- Local research material access instructions and source audit.
 - Local 37-column survey validation and aggregate descriptive statistics.
 - Cronbach's alpha, Pearson correlations, corrected item-total correlations, HTMT and VIF.
 - Exploratory composite-score OLS and bootstrap mediation.
