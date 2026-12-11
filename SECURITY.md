@@ -14,6 +14,6 @@ Reports should be triaged for reproducibility, severity, privacy implications an
 
 ## Safe operation
 
-Use the source checksum manifest, keep private data outside the checkout, run the analysis on authorized files, and inspect the generated public artifact before deployment. Treat repository inputs and third-party dependencies as untrusted. The GitHub Pages build must not include raw records, generated private analysis outputs or credentials.
+Keep private data outside the checkout, run the analysis on authorized files, and inspect the generated public artifact before deployment. Treat repository inputs and third-party dependencies as untrusted. The GitHub Pages build must not include raw records, generated private analysis outputs or credentials.
 
 Supported development target: current main branch. Release support will be documented after a version is published.
