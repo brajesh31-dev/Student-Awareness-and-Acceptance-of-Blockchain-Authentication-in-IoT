@@ -4,6 +4,8 @@
 
 Maintained by [Brajesh Kumar](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com)
 
+[MIT license](LICENSE) · [Documentation](docs/README.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff)
+
 ## Contents
 
 - [Research overview](#research-overview)
@@ -14,6 +16,8 @@ Maintained by [Brajesh Kumar](https://github.com/brajesh31-dev) · [Portfolio](h
 - [Reproducibility](#reproducibility)
 - [Repository organization](#repository-organization)
 - [Privacy and licensing](#privacy-and-licensing)
+- [Original research materials](#original-research-materials)
+- [Local research dashboard](#local-research-dashboard)
 
 ## Research overview
 
@@ -70,7 +74,7 @@ Read [source audit](docs/SOURCE_AUDIT.md) and [data dictionary](docs/DATA_DICTIO
 
 See [source and data governance](docs/SOURCE_AND_DATA_GOVERNANCE.md). The original archive has no explicit licence declaration. New eligible software and documentation are licensed under [MIT](LICENSE), subject to [license scope](LICENSE_SCOPE.md); inclusion of material in this repository does not establish rights over an existing manuscript, survey instrument or participant-level dataset. No original source documents or participant-level records are published in this repository.
 
-## Original source organization
+## Original research materials
 
 See [research materials](research/README.md) for local data access. Use the authorized original CSV with the analysis scripts; private materials are not part of the website or public release.
 
