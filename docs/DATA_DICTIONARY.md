@@ -26,4 +26,4 @@ For a derived local analysis copy only, map 18?21 to 18-21, 22?25 to 22-25 and 2
 
 ## Privacy
 
-Individual responses and combinations of demographic variables may permit re-identification. Public reporting should use aggregate construct results and appropriately grouped demographic summaries; avoid small cells and fine-grained cross-tabulations. Synthetic fixtures must be labeled as such.
+Individual responses and combinations of demographic variables may permit re-identification. This edition publishes fictional aggregates only. Never put participant rows or empirical outputs in the deployable tree.
