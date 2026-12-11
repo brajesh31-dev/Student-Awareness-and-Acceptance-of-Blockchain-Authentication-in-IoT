@@ -1,0 +1,23 @@
+# Private source data and research files
+*.zip
+*.jasp
+*.docx
+*.pdf
+*.xlsx
+*.sav
+*.csv
+!data/aggregate/
+!data/aggregate/*.csv
+!data/synthetic/
+!data/synthetic/*.csv
+data/private/
+research/private/
+runs/
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
