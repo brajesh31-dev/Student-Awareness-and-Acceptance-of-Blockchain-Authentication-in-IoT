@@ -165,6 +165,10 @@ The new implementation is composite-score OLS, not an independent replication of
 
 ## Research results
 
+![Research diagnostics: internal consistency and variance inflation factors](assets/research-diagnostics.svg)
+
+The figure contrasts high internal consistency with substantial multicollinearity; neither should be interpreted in isolation.
+
 ### Descriptive statistics and internal consistency
 
 | Construct | N | Mean | SD | Median | Cronbach's α |
@@ -309,7 +313,8 @@ Both analysis commands reject an existing output filename. Advanced analysis req
 │   ├── survey.py
 │   └── advanced.py
 ├── assets/
-│   └── banner.svg
+│   ├── banner.svg
+│   └── research-diagnostics.svg
 ├── data/
 │   └── aggregate/
 │       ├── construct_summary.csv
